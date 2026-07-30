@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+node-easy-notes-app/node_modules/
+.env
+.venv
+venv/
+env/
+node-easy-notes-app/
